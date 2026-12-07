@@ -33,7 +33,12 @@
     "tar": "^7.5.21",
     "undici": "^6.29.1",
     "msgpack5": "^6.1.0",
-    "fast-xml-parser": "^4.5.5"
+    "@aws-sdk/client-s3": {
+      "fast-xml-parser@<=5.12.1": "^5.12.1"
+    },
+    "@sourceloop/audit-service": {
+      "xlsx@<0.20.2": "https://cdn.sheetjs.com/xlsx-0.20.2/xlsx-0.20.2.tgz"
+    }
   },
   "devDependencies": {
     "@commitlint/cli": "^17.7.1",
