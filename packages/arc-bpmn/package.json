@@ -10,7 +10,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "engines": {
-    "node": "16 || 18 || 20"
+    "node": "22 || 24 || 26"
   },
   "scripts": {
     "build:layers": "scripts/build-dependency-layer.sh",
@@ -93,14 +93,17 @@
     "undici": "^6.29.1"
   },
   "devDependencies": {
-    "@loopback/build": "^10.1.2",
-    "@loopback/eslint-config": "^14.0.3",
-    "@loopback/testlab": "^6.1.2",
+    "@loopback/build": "^13.0.1",
+    "@loopback/eslint-config": "^17.0.0",
+    "@loopback/testlab": "^9.0.1",
     "@types/i18n": "^0.13.6",
-    "@types/node": "^14.18.56",
+    "@types/node": "^22.19.0",
     "@types/node-fetch": "^2.6.4",
-    "eslint": "^8.47.0",
+    "@typescript-eslint/eslint-plugin": "~8.72.2",
+    "@typescript-eslint/parser": "~8.72.2",
+    "@typescript/native": "npm:typescript@~7.0.2",
+    "eslint": "^8.57.1",
     "source-map-support": "^0.5.21",
-    "typescript": "~4.9.5"
+    "typescript": "npm:@typescript/typescript6@~6.0.2"
   }
 }

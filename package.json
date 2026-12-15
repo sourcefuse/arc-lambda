@@ -1,6 +1,9 @@
 {
   "name": "root",
   "private": true,
+  "engines": {
+    "node": "22 || 24 || 26"
+  },
   "workspaces": [
     "packages/*",
     "packages/*/cdk"

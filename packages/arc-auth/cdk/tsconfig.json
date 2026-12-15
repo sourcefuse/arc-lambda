@@ -1,7 +1,6 @@
 {
   "compilerOptions": {
     "alwaysStrict": true,
-    "charset": "utf8",
     "declaration": true,
     "experimentalDecorators": true,
     "inlineSourceMap": true,
@@ -23,7 +22,7 @@
     "target": "ES2018",
     "incremental": true,
     "skipLibCheck": true,
-    "ignoreDeprecations": "5.0",
+    "types": ["node", "jest"],
     "outDir": "dist",
     "rootDir": "src"
   },
