@@ -1,5 +1,5 @@
 # Stage 1: Build Stage
-FROM node:18 AS BUILD_STAGE
+FROM node:24 AS BUILD_STAGE
 
 # Set to a non-root built-in user `node`
 USER node
@@ -32,7 +32,7 @@ RUN npm prune --production
 # Stage 2: Final Image
 
 # Check out https://hub.docker.com/_/node to select a new base image
-FROM public.ecr.aws/lambda/nodejs:18-x86_64
+FROM public.ecr.aws/lambda/nodejs:24-x86_64
 
 # Create app directory
 RUN mkdir -p ${LAMBDA_TASK_ROOT}
