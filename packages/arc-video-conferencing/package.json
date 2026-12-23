@@ -101,6 +101,12 @@
       "swagger-stats": {
         "axios": "^1.4.0"
       }
+    },
+    "rate-limit-mongo": {
+      "mongodb@>=3 <8": "^7.8.0"
+    },
+    "mongodb-connection-string-url": {
+      "whatwg-url": "^14.2.0"
     }
   },
   "devDependencies": {

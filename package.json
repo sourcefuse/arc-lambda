@@ -36,6 +36,12 @@
     "@aws-sdk/client-s3": {
       "fast-xml-parser@<=5.12.1": "^5.12.1"
     },
+    "rate-limit-mongo": {
+      "mongodb@>=3 <8": "^7.8.0"
+    },
+    "mongodb-connection-string-url": {
+      "whatwg-url": "^14.2.0"
+    },
     "@sourceloop/audit-service": {
       "xlsx@<0.20.2": "https://cdn.sheetjs.com/xlsx-0.20.2/xlsx-0.20.2.tgz"
     }
