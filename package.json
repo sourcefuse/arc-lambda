@@ -44,6 +44,9 @@
     },
     "@sourceloop/audit-service": {
       "xlsx@<0.20.2": "https://cdn.sheetjs.com/xlsx-0.20.2/xlsx-0.20.2.tgz"
+    },
+    "@sourceloop/audit-log": {
+      "jsdom@>=20 <30": "^29.1.1"
     }
   },
   "devDependencies": {
