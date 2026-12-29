@@ -94,7 +94,13 @@
       "form-data": "^2.5.6"
     },
     "undici": "^6.29.1",
-    "basic-ftp": "^6.2.4"
+    "basic-ftp": "^6.2.4",
+    "rate-limit-mongo": {
+      "mongodb@>=3 <8": "^7.8.0"
+    },
+    "mongodb-connection-string-url": {
+      "whatwg-url": "^14.2.0"
+    }
   },
   "devDependencies": {
     "@istanbuljs/nyc-config-typescript": "^1.0.2",

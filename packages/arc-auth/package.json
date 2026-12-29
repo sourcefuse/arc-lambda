@@ -100,6 +100,15 @@
     },
     "@mapbox/node-pre-gyp": {
       "tar": "^7.5.21"
+    },
+    "rate-limit-mongo": {
+      "mongodb@>=3 <8": "^7.8.0"
+    },
+    "mongodb-connection-string-url": {
+      "whatwg-url": "^14.2.0"
+    },
+    "@sourceloop/audit-log": {
+      "jsdom@>=20 <30": "^29.1.1"
     }
   },
   "devDependencies": {
